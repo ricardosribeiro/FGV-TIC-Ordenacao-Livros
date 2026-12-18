@@ -1,0 +1,5 @@
+[
+  { "field": "editionYear", "direction": "desc" },
+  { "field": "authorName", "direction": "desc" },
+  { "field": "title", "direction": "asc" }
+]

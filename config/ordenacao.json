@@ -1,0 +1,4 @@
+[
+  { "field": "title", "direction": "asc" },
+  { "field": "authorName", "direction": "asc" }
+]
